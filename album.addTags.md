@@ -1,0 +1,1 @@
+This method corresponds to this API endpoint: https://www.last.fm/api/show/album.addTags
