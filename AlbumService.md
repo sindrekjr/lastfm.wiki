@@ -1,0 +1,1 @@
+This is an overview of the methods supplied by the AlbumService.
